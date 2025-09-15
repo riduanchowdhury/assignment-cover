@@ -40,5 +40,3 @@ Build by - Riduan Chowdhury Noman
 Btach - 15
 Biochemistry and Molecular Biology,
 Gono Bishwabidyalay
-   ```bash
-   git clone https://github.com/your-username/assignment-cover-generator.git
