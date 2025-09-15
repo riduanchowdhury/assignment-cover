@@ -1,0 +1,96 @@
+/* Adds a decorative box at all four corners for the assignment cover page */
+/* Decorative corners and full box border */
+.corner-box {
+  position: absolute;
+  pointer-events: none;
+  z-index: 10;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  width: auto;
+  height: auto;
+}
+.corner-box .corner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid hsl(var(--academic-border));
+  position: absolute;
+  background: transparent;
+}
+.corner-box .corner.tl {
+  top: 0;
+  left: 0;
+  border-right: none;
+  border-bottom: none;
+}
+.corner-box .corner.tr {
+  top: 0;
+  right: 0;
+  border-left: none;
+  border-bottom: none;
+}
+.corner-box .corner.bl {
+  bottom: 0;
+  left: 0;
+  border-right: none;
+  border-top: none;
+}
+.corner-box .corner.br {
+  bottom: 0;
+  right: 0;
+  border-left: none;
+  border-top: none;
+}
+/* Box border lines - fully connected at corners and print-safe */
+.corner-box .border-line {
+  position: absolute;
+  background: hsl(var(--academic-border));
+  z-index: 20;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+.corner-box .border-top {
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+}
+.corner-box .border-bottom {
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+}
+.corner-box .border-left {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 3px;
+}
+.corner-box .border-right {
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 3px;
+}
+
+@media print {
+  .corner-box .border-line {
+    background: #000 !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
+
+/* Print-specific styles to preserve spacing and font sizes */
+@media print {
+  .course-info-print {
+    font-size: 20px !important;
+    padding-left: 80px !important;
+  }
+
+  .submitted-block-print {
+    margin-top: 3rem !important;
+  }
+}
