@@ -1,73 +1,44 @@
-# Welcome to your Lovable project
+# Assignment Cover Page Generator
 
-## Project info
+A simple tool that lets students generate a ready-made **assignment cover page** by entering their details such as:
 
-**URL**: https://lovable.dev/projects/45a97672-6cc0-41e8-aa48-51dc25deff9a
+- Student Name  
+- ID / Roll Number  
+- Teacher’s Name  
+- Course / Subject Name  
+- Subject Code  
+- Assignment Title  
+- Submission Date  
 
-## How can I edit this code?
+The tool automatically creates a formatted cover page with the **University Logo, University Name, and other details** in a clean and professional style.  
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## ✨ Features
+- 🖊️ User-friendly input form (name, teacher, subject, code, etc.)  
+- 🎓 University logo and name at the top of the cover page  
+- 📄 Well-formatted layout for professional academic submissions  
+- 📥 Option to **download cover page as PDF**  
+- 🎨 Customizable design (fonts, colors, and layout can be edited)  
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/45a97672-6cc0-41e8-aa48-51dc25deff9a) and start prompting.
+---
 
-Changes made via Lovable will be committed automatically to this repo.
+## 🚀 How It Works
+1. Open the tool in your browser.  
+2. Fill in the input fields:
+   - Student Name  
+   - Teacher’s Name  
+   - Subject Name & Code  
+   - Assignment Title  
+   - Submission Date  
+3. Click **Generate Cover Page**.  
+4. Preview the formatted cover page.  
+5. Download as PDF or print directly.  
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/45a97672-6cc0-41e8-aa48-51dc25deff9a) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+---
+Build by - Riduan Chowdhury Noman
+Btach - 15
+Biochemistry and Molecular Biology,
+Gono Bishwabidyalay
+   ```bash
+   git clone https://github.com/your-username/assignment-cover-generator.git
