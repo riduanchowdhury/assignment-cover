@@ -36,7 +36,7 @@ The tool automatically creates a formatted cover page with the **University Logo
 5. Download as PDF or print directly.  
 
 ---
-Build by - Riduan Chowdhury Noman
-Btach - 15
+Build by - Riduan Chowdhury Noman <br>
+Batch - 15
 Biochemistry and Molecular Biology,
 Gono Bishwabidyalay
